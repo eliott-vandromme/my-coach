@@ -1,0 +1,33 @@
+.btn-green {
+	background-color: #2ecc71;
+	color: white;
+	padding: 18px 40px;
+	border-radius: 50px;
+	display: inline-block;
+	font-weight: bold;
+	font-size: 20px;
+	transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-green:hover {
+	background-color: #27ae60;
+	transform: scale(1.05);
+}
+
+.btn-green-small {
+	background-color: transparent;
+	color: #2ecc71;
+	border: 2px solid #2ecc71;
+	padding: 10px 20px;
+	border-radius: 4px;
+	display: inline-block;
+	font-weight: bold;
+	font-size: 16px;
+	transition: all 0.3s;
+	margin-top: 15px;
+}
+
+.btn-green-small:hover {
+	background-color: #2ecc71;
+	color: white;
+}
